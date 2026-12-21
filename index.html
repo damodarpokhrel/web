@@ -39,6 +39,20 @@ li{list-style:none;background:#e7eddd;padding:6px 13px;border-radius:20px;font-s
 #contact p,#contact .label{color:#d6e4cd}
 #contact a{display:inline-block;margin:7px 14px 7px 0}
 #contact a:hover{color:#f6cc80}
+img{height:auto;border-radius:12px}
+#home,.split{grid-template-columns:1fr 1fr;align-items:center;gap:4%}
+#about,#contact{grid-template-columns:2fr 1fr 1fr;gap:3%}
+#about p{font:20px/1.55 Georgia}
+#service{padding:0}
+h2{margin-bottom:22px}
+#quotes{background:linear-gradient(90deg,#0d302ce8,#0d302c44),url('images/quotes-bg.jpg') center/cover;border-radius:14px;padding:8% 6%;margin-bottom:48px}
+#quotes p{color:white;font:clamp(23px,3vw,36px)/1.32 Georgia;max-width:24ch;text-shadow:0 1px 4px #102d26}
+#contact{grid-template-columns:1.5fr 1fr 1.2fr}
+@media(max-width:950px){
+#home,#about,#contact,.split{grid-template-columns:1fr;gap:28px}
+#contact img,#about img{max-width:440px}
+}
+@media print{#quotes{display:none}}
 @media(max-width:850px){
 header{gap:14px}nav{width:100%;gap:12px;font-size:14px}
 #home,.split{grid-template-columns:1fr;gap:28px}
@@ -58,30 +72,34 @@ footer{gap:10px}
 </header>
 <main>
 <section id="home">
+<img src="images/home-img.jpg" alt="Damodar Pokhrel wearing a blue suit and cap" fetchpriority="high">
 <div><p class="label">Plant Protection Officer &nbsp; · &nbsp; Nepal</p>
 <h1>Damodar<br>Pokhrel</h1>
 <p>I work with farmers in Nepal to identify crop pests, manage plant diseases and protect harvests. My work draws on more than 14 years in agriculture.</p>
 <div class="actions"><a class="cta" href="#contact">Get in touch &nbsp; ↗</a><a href="#experience">View experience ↓</a></div></div>
-<img src="images/home-img.jpg" alt="Damodar Pokhrel wearing a blue suit and cap" fetchpriority="high">
+
 </section>
 <section class="split" id="about">
-<div><span class="label">01 / Profile</span><h2>My work</h2></div>
-<div id="quotes"><p>At Nepal’s Department of Agriculture, I combine field research with farmer training. I help farmers choose practical ways to manage pests and put national plant protection policies into practice.</p>
-<ul id="service"><li>Integrated pest management</li><li>Disease control</li><li>Technical reporting</li><li>Graphic design</li><li>Web development</li><li>Python</li></ul></div>
+<div><span class="label">01 / Profile</span><h2>My work</h2>
+<p>At Nepal’s Department of Agriculture, I combine field research with farmer training. I help farmers choose practical ways to manage pests and put national plant protection policies into practice.</p></div>
+<img src="images/about-img.jpg" alt="Damodar wearing a protective beekeeping veil">
+<ul id="service"><li>Integrated pest management</li><li>Disease control</li><li>Technical reporting</li><li>Graphic design</li><li>Web development</li><li>Python</li></ul>
 </section>
 <section class="split" id="experience">
-<div><span class="label">02 / Public service</span><h2>Experience</h2></div>
-<div><article><span class="label">Dec 2015 – Present</span><h3>Plant Protection Officer</h3><p>Department of Agriculture, Government of Nepal</p></article>
+<img src="images/experience-img.jpg" alt="Reviewing a phone at a desk">
+<div><span class="label">02 / Public service</span><h2>Experience</h2><article><span class="label">Dec 2015 – Present</span><h3>Plant Protection Officer</h3><p>Department of Agriculture, Government of Nepal</p></article>
 <article><span class="label">Oct 2010 – Nov 2015</span><h3>Non-Gazetted First Class</h3><p>District Agriculture Development Office, Khotang</p></article></div>
 </section>
 <section class="split" id="education">
-<div><span class="label">03 / Qualifications</span><h2>Education</h2></div>
-<div><article><span class="label">Feb 2018 – Nov 2022</span><h3>Bachelor’s degree in Agricultural Science</h3><p>Agriculture and Forestry University, Rampur, Chitwan</p></article>
+<div><span class="label">03 / Qualifications</span><h2>Education</h2><article><span class="label">Feb 2018 – Nov 2022</span><h3>Bachelor’s degree in Agricultural Science</h3><p>Agriculture and Forestry University, Rampur, Chitwan</p></article>
 <article><span class="label">Sep 2001 – May 2004</span><h3>Intermediate of Science in Agriculture</h3><p>Madan Memorial Academy Nepal, Mangalbare, Morang</p></article>
 <div class="actions"><button class="cta" style="border:none;font:inherit;cursor:pointer" onclick="window.print()">Print or save CV as PDF</button></div></div>
+<img src="images/education-img.jpg" alt="Working on notes beside a laptop">
 </section>
+<section id="quotes"><p>My goal is to help farmers protect their crops through practical training and sustainable pest management.</p></section>
 <section class="split" id="contact">
 <div><span class="label">04 / Contact</span><h2>Get in touch</h2></div>
+<img src="images/contact-img.jpeg" alt="Damodar seated on a red sofa">
 <div><p>Department of Agriculture<br>Hariharbhawan, Lalitpur, Nepal</p>
 <a href="mailto:agrotecn@gmail.com">agrotecn@gmail.com</a> <a href="tel:+9779852675354">+977 9852675354</a></div>
 </section>
