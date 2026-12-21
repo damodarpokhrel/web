@@ -1,747 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="Q_FkASDKciBfpFSFd2valDe4-GlR-8wfk9xz62u9JzE" />
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=Edge">
-<meta name="description" content="">
-<meta name="keywords" content="">
-<meta name="author" content="templatemo">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Damodar Pokhrel</title>
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/animate.css">
-<link rel="stylesheet" href="css/font-awesome.min.css">
-<link rel="stylesheet" href="css/templatemo-style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Damodar Pokhrel | Plant Protection Officer in Nepal</title>
+<meta name="description" content="Damodar Pokhrel works with farmers in Nepal on crop health, pest management and disease control. Explore his experience, education and tools.">
 <style>
-    :root {
-        --primary-color: #2c3e50;
-        --secondary-color: #3498db;
-        --accent-color: #e74c3c;
-        --text-light: #ecf0f1;
-        --text-dark: #2c3e50;
-        --bg-light: #f8f9fa;
-        --bg-dark: #2c3e50;
-        --gradient-primary: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
-        --gradient-accent: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
-    }
-
-    /* Global Styles */
-    body {
-        font-family: 'Source Sans Pro', sans-serif;
-        color: var(--text-dark);
-        line-height: 1.6;
-    }
-
-    /* Navigation */
-    .navbar {
-        background: rgba(44, 62, 80, 0.95);
-        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        transition: all 0.3s ease;
-        min-height: 50px;
-        margin-bottom: 0;
-    }
-
-    .navbar-brand {
-        font-weight: 700;
-        color: var(--text-light) !important;
-        padding: 10px 15px;
-        font-size: 18px;
-    }
-
-    .navbar-nav > li > a {
-        color: var(--text-light) !important;
-        transition: all 0.3s ease;
-        padding: 15px 10px;
-        line-height: 20px;
-    }
-
-    .navbar-nav > li > a:hover {
-        color: var(--secondary-color) !important;
-    }
-
-    .navbar-toggle {
-        margin-top: 8px;
-        margin-bottom: 8px;
-    }
-
-    .navbar-toggle .icon-bar {
-        background-color: var(--text-light);
-    }
-
-    /* Add this to ensure navbar stays dark when scrolling */
-    .navbar.scrolled {
-        background: rgba(44, 62, 80, 0.98) !important;
-    }
-
-    /* Home Section */
-    .home-thumb {
-        padding: 120px 0 50px;
-    }
-
-    .section-title h1 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 20px;
-        background: var(--gradient-primary);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-
-    .section-btn {
-        background: var(--gradient-primary);
-        border: none;
-        padding: 12px 30px;
-        border-radius: 30px;
-        color: var(--text-light);
-        font-weight: 600;
-        transition: all 0.3s ease;
-    }
-
-    .section-btn:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        color: var(--text-light);
-    }
-
-    /* About Section */
-    .about-thumb {
-        padding: 50px 0;
-    }
-
-    .skill-thumb {
-        padding: 40px;
-        border-radius: 0;
-        height: 100%;
-    }
-
-    .progress {
-        height: 8px;
-        background: rgba(255,255,255,0.2);
-        border-radius: 4px;
-        margin-bottom: 20px;
-    }
-
-    .progress-bar {
-        background: var(--secondary-color);
-        border-radius: 4px;
-    }
-
-    /* Add styles for skill text */
-    .skill-thumb strong {
-        color: #ffffff;
-        font-size: 16px;
-        margin-bottom: 5px;
-        display: block;
-    }
-
-    .skill-thumb .color-white {
-        color: #ffffff !important;
-    }
-
-    .skill-thumb .section-title h1 {
-        color: #ffffff !important;
-        -webkit-text-fill-color: #ffffff !important;
-    }
-
-    /* Service Section */
-    .service-thumb {
-        padding: 40px;
-        height: 100%;
-        transition: all 0.3s ease;
-    }
-
-    .service-thumb:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-    }
-
-    .service-thumb i {
-        font-size: 2.5rem;
-        color: var(--secondary-color);
-    }
-
-    /* Experience & Education Sections */
-    .experience-thumb, .education-thumb {
-        padding: 50px 0;
-    }
-
-    .media-object {
-        width: 60px;
-        height: 60px;
-        background: var(--gradient-primary);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-light);
-        font-size: 1.5rem;
-    }
-
-    /* Contact Section */
-    .contact-form {
-        padding: 40px;
-        border-radius: 10px;
-        height: 100%;
-    }
-
-    .contact-form input,
-    .contact-form textarea {
-        background: rgba(255,255,255,0.1);
-        border: 1px solid rgba(255,255,255,0.2);
-        color: var(--text-light);
-        padding: 12px;
-        border-radius: 5px;
-        margin-bottom: 20px;
-    }
-
-    .contact-form input:focus,
-    .contact-form textarea:focus {
-        background: rgba(255,255,255,0.2);
-        border-color: var(--secondary-color);
-        color: var(--text-light);
-    }
-
-    .contact-form input::placeholder,
-    .contact-form textarea::placeholder {
-        color: rgba(255,255,255,0.7);
-    }
-
-    
-
-    .contact-info h3 {
-        color: var(--text-light);
-        margin-bottom: 20px;
-    }
-
-    .contact-info p {
-        color: var(--text-light);
-        margin-bottom: 15px;
-    }
-
-    .contact-info a {
-        color: var(--secondary-color);
-        text-decoration: none;
-        transition: all 0.3s ease;
-    }
-
-    .contact-info a:hover {
-        color: var(--accent-color);
-    }
-
-    /* Footer */
-    footer {
-        background: var(--bg-dark);
-        padding: 30px 0;
-    }
-
-    .footer-copyright {
-        color: var(--text-light);
-    }
-
-    .social-media a {
-        color: var(--text-light);
-        font-size: 1.5rem;
-        margin: 0 10px;
-        transition: all 0.3s ease;
-    }
-
-    .social-media a:hover {
-        color: var(--secondary-color);
-        transform: translateY(-3px);
-    }
-
-    /* Responsive Design */
-    @media (max-width: 768px) {
-        .section-title h1 {
-            font-size: 2rem;
-        }
-        
-        .service-thumb {
-            margin-bottom: 30px;
-        }
-        
-        .contact-form, .contact-info {
-            margin-bottom: 30px;
-        }
-        
-        .media-object {
-            width: 50px;
-            height: 50px;
-            font-size: 1.2rem;
-        }
-    }
-
-    /* Background Images */
-    .background-image {
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        height: 300px;
-        width: 100%;
-        margin: 0 auto;
-        display: block;
-    }
-
-    /* Specific image sizes */
-    .home-img {
-        background-image: url('images/home-img.jpg');
-        height: 400px;
-    }
-
-    .about-img {
-        background-image: url('images/about-img.jpg');
-        height: 300px;
-    }
-
-    .experience-img {
-        background-image: url('images/experience-img.jpg');
-        height: 300px;
-    }
-
- 
-
-    .contact-img {
-        background-image: url('images/contact-img.jpeg');
-        height: 100%;
-        min-height: 100vh;
-    }
-
-    /* Responsive image adjustments */
-    @media (max-width: 768px) {
-        .background-image {
-            height: 250px;
-        }
-        .home-img {
-            height: 300px;
-        }
-    }
-
-    @media (max-width: 480px) {
-        .background-image {
-            height: 200px;
-        }
-        .home-img {
-            height: 250px;
-        }
-    }
-
-    /* Animations */
-    .wow {
-        visibility: hidden;
-        animation-duration: 0.6s;
-        animation-fill-mode: both;
-    }
-
-    .fadeInUp {
-        animation-name: fadeInUp;
-    }
-
-    @keyframes fadeInUp {
-        from {
-            opacity: 0;
-            transform: translate3d(0, 40px, 0);
-        }
-        to {
-            opacity: 1;
-            transform: translate3d(0, 0, 0);
-        }
-    }
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f2;color:#123f34;font:17px/1.65 system-ui,sans-serif}
+main,header,footer{width:min(1140px,90%);margin:auto}
+a{color:inherit;text-underline-offset:5px}
+a:hover{color:#976019}
+header,nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+header,footer{padding:22px 0;font-size:15px}
+nav a,.brand,.cta{text-decoration:none;font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;font: bold 22px Georgia}
+nav a:hover{text-decoration:underline}
+section{border-top:1px solid #c8d1c4;padding:65px 0}
+#home,.split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(42px,5vw,68px)/1.03 Georgia;letter-spacing:-.045em}
+h1{font-size:clamp(74px,8vw,110px);line-height:.94;margin:24px 0}
+h3{font-size:21px;line-height:1.3}
+p{color:#465d54;max-width:60ch}
+.label{font:bold 12px/1.6 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#586b3c}
+.actions{justify-content:flex-start;margin-top:30px;font-size:16px}
+.cta{display:inline-block;background:#123f34;color:white;padding:13px 22px;border-radius:30px}
+.cta:hover{background:#295f49;color:white}
+img{width:100%;height:clamp(440px,38vw,530px);object-fit:cover;object-position:61% center;border-radius:48% 48% 5px 5px}
+.split{align-items:start;grid-template-columns:36% 1fr}
+h2{margin-top:10px;font-size:clamp(40px,4vw,56px)}
+article+article{border-top:1px solid #c8d1c4;margin-top:22px;padding-top:22px}
+article h3{margin:6px 0}
+#about p{font:25px/1.48 Georgia;color:inherit}
+#service{padding:24px 0 0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+li{list-style:none;background:#e7eddd;padding:6px 13px;border-radius:20px;font-size:14px}
+#contact{background:#103e32;color:white;padding:5%;border-radius:16px}
+#contact p,#contact .label{color:#d6e4cd}
+#contact a{display:inline-block;margin:7px 14px 7px 0}
+#contact a:hover{color:#f6cc80}
+@media(max-width:850px){
+header{gap:14px}nav{width:100%;gap:12px;font-size:14px}
+#home,.split{grid-template-columns:1fr;gap:28px}
+section{padding:36px 0}
+img{height:auto;border-radius:16px}
+h1{font-size:clamp(58px,15vw,84px)}
+#contact{padding:28px 6%}
+footer{gap:10px}
+}
+@media print{main{width:100%}.split{display:block}h2{margin:0 0 6px}article+article{margin-top:6px;padding-top:6px}#service{padding-top:6px}li{padding:0 4px;font-size:11px}nav,.actions,img,footer,.brand,button{display:none}section,#contact{padding:14px 0;break-inside:avoid}#home{display:block}h1,h2{font-size:23px;margin:0}h3{font-size:15px}body,#about p{font-size:12px}#contact,#contact p,#contact .label{color:black;background:white}}
 </style>
-
 </head>
-<body data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
-
-
-<!-- PRE LOADER -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-<div class="preloader">
-     <div class="spinner">
-          <span class="spinner-rotate"></span>
-     </div>
-</div>
-
-
-<!-- Navigation Section -->
-
-<div class="navbar navbar-fixed-top custom-navbar" role="navigation">
-     <div class="container">
-
-          <!-- navbar header -->
-          <div class="navbar-header">
-               <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse" title="Toggle navigation">
-                    <span class="icon icon-bar"></span>
-                    <span class="icon icon-bar"></span>
-                    <span class="icon icon-bar"></span>
-               </button>
-               <a href="index.html" class="navbar-brand">DAMODAR POKHREL</a>
-          </div>
-
-          <div class="collapse navbar-collapse">
-               <ul class="nav navbar-nav navbar-right">
-                    <li><a href="#home" class="smoothScroll">Home</a></li>
-                    <li><a href="tools.html">Tools</a></li>
-                    <li><a href="#about" class="smoothScroll">About Me</a></li>
-                    <li><a href="#experience" class="smoothScroll">Experiences</a></li>
-                    <li><a href="#quotes" class="smoothScroll">Testimonial</a></li>
-                    <li><a href="#contact" class="smoothScroll">Contact</a></li>
-               </ul>
-          </div>
-
-     </div>
-</div>
-
-
-<!-- Home Section -->
-
-<section id="home" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="home-img"></div>
-               </div>
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="home-thumb">
-                         <div class="section-title">
-                              <h4 class="wow fadeInUp" data-wow-delay="0.3s">welcome to my website</h4>
-                              <h1 class="wow fadeInUp" data-wow-delay="0.6s">Hello, I am <strong>Damodar Pokhrel</strong> currently based in Nepal.</h1>
-                              <p class="wow fadeInUp" data-wow-delay="0.9s">A creative thinker with a background in Agriculture, dedicated to using design to solve complex problems and deliver engaging experiences.
-
-                                    A passionate and results-oriented professional with 14+ years of experience in Agriculture.
-                                    
-                                    Specializing in Plant Protection. The Enthusiastic about continuous learning and collaborating to achieve impactful outcomes..</p>
-                              
-                              <a href="#about" class="wow fadeInUp smoothScroll section-btn btn btn-success" data-wow-delay="1.4s">Get Started</a>
-                         </div>
-                    </div>
-               </div>
-
-
-          </div>
-     </div>
+<body>
+<header>
+<a class="brand" href="#home"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><path fill="#617d3d" d="M17 21Q14 4 33 2Q33 20 17 21"/><path fill="currentColor" d="M17 28Q1 28 1 11Q18 12 17 28"/><path stroke="currentColor" stroke-width="2" d="M17 34V19"/></svg>Damodar Pokhrel</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="tools.html">Tools</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="home">
+<div><p class="label">Plant Protection Officer &nbsp; · &nbsp; Nepal</p>
+<h1>Damodar<br>Pokhrel</h1>
+<p>I work with farmers in Nepal to identify crop pests, manage plant diseases and protect harvests. My work draws on more than 14 years in agriculture.</p>
+<div class="actions"><a class="cta" href="#contact">Get in touch &nbsp; ↗</a><a href="#experience">View experience ↓</a></div></div>
+<img src="images/home-img.jpg" alt="Damodar Pokhrel wearing a blue suit and cap" fetchpriority="high">
 </section>
-
-
-<!-- About Section -->
-
-<section id="about" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-6 col-sm-12">
-                    <div class="about-thumb">
-                         <div class="wow fadeInUp section-title" data-wow-delay="0.4s">
-                              <h1>Professional Profile</h1>
-                         </div>
-                         <div class="wow fadeInUp" data-wow-delay="0.8s">
-                              <p>Dedicated and knowledgeable Plant Protection Officer with expertise in agricultural pest management, disease control, and sustainable farming practices. Currently serving in the Ministry of Agriculture and Livestock Development, Department of Agriculture, Government of Nepal. </p>
-                              <p>Experienced in implementing plant protection policies, conducting field research, and providing technical support to farmers to enhance crop health and productivity. Passionate about sustainable agriculture and ensuring food security through integrated pest management and innovative solutions.</p>
-                         </div>
-                    </div>
-               </div>
-
-               <div class="col-md-3 col-sm-6">
-                    <div class="background-image about-img"></div>
-               </div>
-
-               <div class="bg-yellow col-md-3 col-sm-6">
-                    <div class="skill-thumb">
-                         <div class="wow fadeInUp section-title color-white" data-wow-delay="1.2s">
-                              <h1>My Skills</h1>
-                              <p class="color-white">	Pest and disease management strategies,  Integrated Pest Management (IPM) </p>
-                         </div>
-
-                         <div class=" wow fadeInUp skills-thumb" data-wow-delay="1.6s">
-                         <strong>Insect Management</strong>
-                              <span class="color-white pull-right">90%</span>
-                                   <div class="progress">
-                                        <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-                                   </div>
-
-                         <strong>Pest Management</strong>
-                              <span class="color-white pull-right">70%</span>
-                                   <div class="progress">
-                                        <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width: 70%;"></div>
-                                   </div>
-
-                         <strong>Report writing and documentation</strong>
-                              <span class="color-white pull-right">80%</span>
-                                   <div class="progress">
-                                        <div class="progress-bar progress-bar-primary" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-                                   </div>
-                         </div>
-
-                    </div>
-               </div>
-
-          </div>
-     </div>
+<section class="split" id="about">
+<div><span class="label">01 / Profile</span><h2>My work</h2></div>
+<div id="quotes"><p>At Nepal’s Department of Agriculture, I combine field research with farmer training. I help farmers choose practical ways to manage pests and put national plant protection policies into practice.</p>
+<ul id="service"><li>Integrated pest management</li><li>Disease control</li><li>Technical reporting</li><li>Graphic design</li><li>Web development</li><li>Python</li></ul></div>
 </section>
-
-
-<!-- Service Section -->
-
-<section id="service" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="bg-yellow col-md-3 col-sm-6">
-                    <div class="wow fadeInUp color-white service-thumb" data-wow-delay="0.8s">
-                         <i class="fa fa-file"></i>
-                              <h3>Report writing</h3>
-                              <p class="color-white">You can make anything by writing..</p>
-                    </div>
-               </div>
-
-               <div class="col-md-3 col-sm-6">
-                    <div class="wow fadeInUp color-white service-thumb" data-wow-delay="1.2s">
-                         <i class="fa fa-paint-brush"></i>
-                              <h3>Graphic Design</h3>
-                              <p class="color-white">Designers act as visual communicators.</p>
-                    </div>
-               </div>
-
-               <div class="bg-dark col-md-3 col-sm-6">
-                    <div class="wow fadeInUp color-white service-thumb" data-wow-delay="1.6s">
-                         <i class="fa fa-table"></i>
-                              <h3>Web Development</h3>
-                              <p class="color-white">Be the change you wish to see in the world.</p>
-                    </div>
-               </div>
-
-               <div class="bg-white col-md-3 col-sm-6">
-                    <div class="wow fadeInUp service-thumb" data-wow-delay="1.8s">
-                         <i class="fa fa-code"></i>
-                              <h3>Python Programming</h3>
-                         <p>It always seems impossible until it's done.</p>
-                    </div>
-               </div>
-
-          </div>
-     </div>
+<section class="split" id="experience">
+<div><span class="label">02 / Public service</span><h2>Experience</h2></div>
+<div><article><span class="label">Dec 2015 – Present</span><h3>Plant Protection Officer</h3><p>Department of Agriculture, Government of Nepal</p></article>
+<article><span class="label">Oct 2010 – Nov 2015</span><h3>Non-Gazetted First Class</h3><p>District Agriculture Development Office, Khotang</p></article></div>
 </section>
-
-
-<!-- Experience Section -->
-
-<section id="experience" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="background-image experience-img"></div>
-               </div>
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="color-white experience-thumb">
-                         <div class="wow fadeInUp section-title" data-wow-delay="0.8s">
-                              <h1>My Experiences</h1>
-                              <p class="color-white">Previous companies and my tasks</p>
-                         </div>
-
-                         <div class="wow fadeInUp color-white media" data-wow-delay="1.2s">
-                              <div class="media-object media-left">
-                                   <i class="fas fa-seedling"></i>
-                              </div>
-                              <div class="media-body">
-                                   <h3 class="media-heading">Non Gazetted First<br><small>2010 Oct - 2015 Nov</small></h3>
-                                   <p class="color-white">District Agriculture Development Office, Khotang</p>
-                              </div>
-                         </div>
-
-                         <div class="wow fadeInUp color-white media" data-wow-delay="1.6s">
-                              <div class="media-object media-left">
-                                   <i class="fas fa-leaf"></i>
-                              </div>
-                              <div class="media-body">
-                                   <h3 class="media-heading">Plant Protection Officer
-                                        <br><small>2015 Dec - Till date</small></h3>
-                                   <p class="color-white">Department of Agriculture, Government of Nepal</p>
-                              </div>
-                         </div>
-
-                    </div>
-               </div>
-
-          </div>
-     </div>
+<section class="split" id="education">
+<div><span class="label">03 / Qualifications</span><h2>Education</h2></div>
+<div><article><span class="label">Feb 2018 – Nov 2022</span><h3>Bachelor’s degree in Agricultural Science</h3><p>Agriculture and Forestry University, Rampur, Chitwan</p></article>
+<article><span class="label">Sep 2001 – May 2004</span><h3>Intermediate of Science in Agriculture</h3><p>Madan Memorial Academy Nepal, Mangalbare, Morang</p></article>
+<div class="actions"><button class="cta" style="border:none;font:inherit;cursor:pointer" onclick="window.print()">Print or save CV as PDF</button></div></div>
 </section>
-
-
-<!-- Education Section -->
-
-<section id="education" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="color-white education-thumb">
-                         <div class="wow fadeInUp section-title" data-wow-delay="0.8s">
-                              <h1>My Education</h1>
-                              <p class="color-white">I'am a graduate of Agriculture Science.</p>
-                         </div>
-
-                         <div class="wow fadeInUp color-white media" data-wow-delay="1.2s">
-                              <div class="media-object media-left">
-                                   <i class="fas fa-graduation-cap"></i>
-                              </div>
-                              <div class="media-body">
-                                   <h3 class="media-heading">Bachelor in Agriculture Science <br><small>2018 FEB - 2022 NOV</small></h3>
-                                   <p class="color-white">Agriculture and Forestry University, Rampur,Chitwan, Nepal.</p>
-                              </div>
-                         </div>
-
-                         <div class="wow fadeInUp color-white media" data-wow-delay="1.6s">
-                              <div class="media-object media-left">
-                                   <i class="fas fa-university"></i>
-                              </div>
-                              <div class="media-body">
-                                   <h3 class="media-heading">Intermediate of Science in Agriculture <br><small>2001 Sep - 2004 May</small></h3>
-                                   <p class="color-white">Madan Memorial Academy Nepal, Mangalbare, Morang, Nepal</p>
-                              </div>
-                         </div>
-
-                    </div>
-               </div>
-
-               <div class="col-md-6 col-sm-6">
-                    <div class="background-image education-img"></div>
-               </div>
-
-          </div>
-     </div>
+<section class="split" id="contact">
+<div><span class="label">04 / Contact</span><h2>Get in touch</h2></div>
+<div><p>Department of Agriculture<br>Hariharbhawan, Lalitpur, Nepal</p>
+<a href="mailto:agrotecn@gmail.com">agrotecn@gmail.com</a> <a href="tel:+9779852675354">+977 9852675354</a></div>
 </section>
-
-
-<!-- Quotes Section -->
-
-<section id="quotes" class="parallax-section">
-     <div class="overlay"></div>
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-offset-1 col-md-10 col-sm-12">
-                    <i class="wow fadeInUp fa fa-star" data-wow-delay="0.6s"></i>
-                    <h2 class="wow fadeInUp" data-wow-delay="0.8s">Mr. Damodar Pokhrel is a dedicated Plant Protection Officer with expertise in pest management, farmer training, and policy implementation, contributing to sustainable agriculture and improved crop productivity in Nepal.</h2>
-                    <p class="wow fadeInUp" data-wow-delay="1s">Proactive approach, technical expertise, and passion for innovation have made him a trusted advisor among farmers and stakeholders alike.</p>
-               </div>
-
-          </div>
-     </div>
-</section>
-
-
-<!-- Contact Section -->
-
-<section id="contact" class="parallax-section">
-     <div class="container">
-          <div class="row">
-
-               <div class="col-md-6 col-sm-12">
-                    <div class="contact-form">
-                         <div class="wow fadeInUp section-title" data-wow-delay="0.2s">
-                              <h1 class="color-white">Say hello..</h1>
-                              <p class="color-white">Send a Note to the Plant Protection Officer </p>
-                         </div>
-
-                         <div id="contact-form">
-                              <form action="#template-mo" method="post">
-                                   <div class="wow fadeInUp" data-wow-delay="1s">
-                                        <input name="fullname" type="text" class="form-control" id="fullname" placeholder="Your Name">
-                                   </div>
-                                   <div class="wow fadeInUp" data-wow-delay="1.2s">
-                                        <input name="email" type="email" class="form-control" id="email" placeholder="Your Email">
-                                   </div>
-                                   <div class="wow fadeInUp" data-wow-delay="1.4s">
-                                        <textarea name="message" rows="5" class="form-control" id="message" placeholder="Write your message..."></textarea>
-                                   </div>
-                                   <div class="wow fadeInUp col-md-6 col-sm-8" data-wow-delay="1.6s">
-                                        <input name="submit" type="submit" class="form-control" id="submit" value="Send">
-                                   </div>
-                              </form>
-                         </div>
-
-                    </div>
-               </div>
-
-               <div class="col-md-3 col-sm-6">
-                    <div class="background-image contact-img"></div>
-               </div>
-
-               <div class="bg-dark col-md-3 col-sm-6">
-                    <div class="contact-thumb">
-                         <div class="wow fadeInUp contact-info" data-wow-delay="0.6s">
-                              <h3 class="color-white">Visit my office</h3>
-                              <p>Department of Agriculture
-                                   Hariharbhawan, Lalitpur</p>
-                         </div>
-
-                         <div class="wow fadeInUp contact-info" data-wow-delay="0.8s">
-                              <h3 class="color-white">Contact.</h3>
-                              <p><i class="fa fa-phone"></i> 9852675354</p>
-                              <p><i class="fa fa-envelope"></i> <a href="mailto:agrotecn@gmil.com">agrotecn@gmail.com</a></p>
-                              <p><i class="fa fa-globe"></i> <a href="#">damodar-pokhrel.com.np</a></p>
-                         </div>
-
-                    </div>
-               </div>
-
-          </div>
-     </div>
-</section>
-
-<!-- Footer Section -->
-
-<footer>
-	<div class="container">
-		<div class="row">
-
-               <div class="col-md-12 col-sm-12">
-                    <div class="wow fadeInUp footer-copyright" data-wow-delay="1.8s">
-                         <p>Copyright &copy; 2025 Damodar Pokhrel
-                    </div>
-				<div class="social-media">
-                         <a href="https://www.facebook.com/agrotecn" target="blank" title="Facebook">
-                             <i class="fab fa-facebook"></i>
-                         </a>
-                         <a href="https://www.linkedin.com/in/damodar-pokhrel-b9b0b2214" target="blank" title="LinkedIn">
-                             <i class="fab fa-linkedin"></i>
-                         </a>        
-                         <a href="https://www.instagram.com/damodarpokhrel" target="blank" title="Instagram">
-                             <i class="fab fa-instagram"></i>
-                         </a>
-                     </div>   
-               </div>
-			
-		</div>
-	</div>
-</footer>
-
-<!-- SCRIPTS -->
-
-<script src="js/jquery.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/jquery.parallax.js"></script>
-<script src="js/smoothscroll.js"></script>
-<script src="js/wow.min.js"></script>
-<script src="js/custom.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/nepali-date-converter/dist/nepali-date-converter.umd.js"></script>
-<script src="js/nepali-converter.js"></script>
-
-<script>
-    $(window).scroll(function() {
-        if ($(this).scrollTop() > 50) {
-            $('.navbar').addClass('scrolled');
-        } else {
-            $('.navbar').removeClass('scrolled');
-        }
-    });
-</script>
-
-</body>
-</html>
+</main>
+<footer>© Damodar Pokhrel<nav aria-label="Social links"><a href="https://www.linkedin.com/in/damodar-pokhrel-b9b0b2214">LinkedIn</a><a href="https://www.facebook.com/agrotecn">Facebook</a><a href="https://www.instagram.com/damodarpokhrel">Instagram</a></nav></footer>
+</body></html>
