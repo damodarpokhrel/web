@@ -356,7 +356,8 @@
 #service .row, #contact .row {display:flex; flex-wrap:wrap; margin:0}
 #service .row::before, #service .row::after, #contact .row::before, #contact .row::after {display:none}
 #service .row > div, #contact .row > div {padding:0; min-width:0}
-#service .service-thumb {margin:0}
+#service .service-thumb {margin:0; height:100%}
+#service .service-thumb:hover {transform:none; box-shadow:none}
 #contact .contact-form, #contact .contact-thumb {min-height:0; overflow-wrap:anywhere}
 #contact .row > div:nth-child(2) {display:flex; align-items:center; background:#161616}
 #contact .contact-img {width:100%; max-width:406px; margin:auto; min-height:0; height:auto; aspect-ratio:1546/1600; background-size:contain; background-position:center}
