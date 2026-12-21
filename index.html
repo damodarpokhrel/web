@@ -360,10 +360,14 @@
 #service .service-thumb:hover {transform:none; box-shadow:none}
 #contact .contact-form, #contact .contact-thumb {min-height:0; overflow-wrap:anywhere}
 #contact .row > div:nth-child(2) {display:flex; align-items:center; background:#161616}
-#contact .contact-img {width:100%; max-width:406px; margin:auto; min-height:0; height:auto; aspect-ratio:2001/2048; background:none}
+#contact .contact-img {display:block; width:100%; min-height:0; height:auto; margin:auto; background:none}
+@media(min-width:768px){
+ #contact .row > div:nth-child(2) {position:relative}
+ #contact .contact-img {position:absolute; inset:0; height:100%; object-fit:cover; object-position:50% 15%}
+}
 @media(max-width:767px){
  #service .row > div, #contact .row > div {width:100%}
- #contact .contact-img {max-width:330px}
+ #contact .contact-img {max-height:420px; object-fit:cover; object-position:50% 15%}
 }
 </style>
 </head>
