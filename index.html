@@ -305,7 +305,7 @@
  
 
     .contact-img {
-        background-image: url('images/contact-img.jpeg');
+        background: none;
         height: 100%;
         min-height: 100vh;
     }
@@ -352,6 +352,20 @@
     }
 </style>
 
+<style>
+#service .row, #contact .row {display:flex; flex-wrap:wrap; margin:0}
+#service .row::before, #service .row::after, #contact .row::before, #contact .row::after {display:none}
+#service .row > div, #contact .row > div {padding:0; min-width:0}
+#service .service-thumb {margin:0; height:100%}
+#service .service-thumb:hover {transform:none; box-shadow:none}
+#contact .contact-form, #contact .contact-thumb {min-height:0; overflow-wrap:anywhere}
+#contact .row > div:nth-child(2) {display:flex; align-items:center; background:#161616}
+#contact .contact-img {width:100%; max-width:406px; margin:auto; min-height:0; height:auto; aspect-ratio:2001/2048; background:none}
+@media(max-width:767px){
+ #service .row > div, #contact .row > div {width:100%}
+ #contact .contact-img {max-width:330px}
+}
+</style>
 </head>
 <body data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
 
@@ -410,13 +424,10 @@
                          <div class="section-title">
                               <h4 class="wow fadeInUp" data-wow-delay="0.3s">welcome to my website</h4>
                               <h1 class="wow fadeInUp" data-wow-delay="0.6s">Hello, I am <strong>Damodar Pokhrel</strong> currently based in Nepal.</h1>
-                              <p class="wow fadeInUp" data-wow-delay="0.9s">A creative thinker with a background in Agriculture, dedicated to using design to solve complex problems and deliver engaging experiences.
-
-                                    A passionate and results-oriented professional with 14+ years of experience in Agriculture.
-                                    
-                                    Specializing in Plant Protection. The Enthusiastic about continuous learning and collaborating to achieve impactful outcomes..</p>
+                              <p class="wow fadeInUp" data-wow-delay="0.9s">I’m a Plant Protection Officer with more than 14 years of experience in agriculture. I work with farmers in Nepal to identify pests, manage plant diseases and protect their crops.</p>
                               
                               <a href="#about" class="wow fadeInUp smoothScroll section-btn btn btn-success" data-wow-delay="1.4s">Get Started</a>
+                              <a href="Mycv/DAMODAR%20POKHREL%20cv.pdf" target="_blank" rel="noopener" class="section-btn btn btn-success" style="margin-top: 10px; margin-bottom: 10px;">View My CV (PDF)</a>
                          </div>
                     </div>
                </div>
@@ -439,7 +450,7 @@
                               <h1>Professional Profile</h1>
                          </div>
                          <div class="wow fadeInUp" data-wow-delay="0.8s">
-                              <p>Dedicated and knowledgeable Plant Protection Officer with expertise in agricultural pest management, disease control, and sustainable farming practices. Currently serving in the Ministry of Agriculture and Livestock Development, Department of Agriculture, Government of Nepal. </p>
+                              <p>Dedicated and knowledgeable Plant Protection Officer with expertise in agricultural pest management, disease control, and sustainable farming practices. I currently work at the Cardamom Development Center, Fikkal, Ilam. </p>
                               <p>Experienced in implementing plant protection policies, conducting field research, and providing technical support to farmers to enhance crop health and productivity. Passionate about sustainable agriculture and ensuring food security through integrated pest management and innovative solutions.</p>
                          </div>
                     </div>
@@ -541,7 +552,7 @@
                     <div class="color-white experience-thumb">
                          <div class="wow fadeInUp section-title" data-wow-delay="0.8s">
                               <h1>My Experiences</h1>
-                              <p class="color-white">Previous companies and my tasks</p>
+                              <p class="color-white">Public service in agriculture</p>
                          </div>
 
                          <div class="wow fadeInUp color-white media" data-wow-delay="1.2s">
@@ -549,7 +560,7 @@
                                    <i class="fas fa-seedling"></i>
                               </div>
                               <div class="media-body">
-                                   <h3 class="media-heading">Non Gazetted First<br><small>2010 Oct - 2015 Nov</small></h3>
+                                   <h3 class="media-heading">Non Gazetted First<br><small>Oct 2010 – Nov 2015</small></h3>
                                    <p class="color-white">District Agriculture Development Office, Khotang</p>
                               </div>
                          </div>
@@ -560,8 +571,8 @@
                               </div>
                               <div class="media-body">
                                    <h3 class="media-heading">Plant Protection Officer
-                                        <br><small>2015 Dec - Till date</small></h3>
-                                   <p class="color-white">Department of Agriculture, Government of Nepal</p>
+                                        <br><small>Dec 2015 – Present</small></h3>
+                                   <p class="color-white">Cardamom Development Center, Fikkal, Ilam.</p>
                               </div>
                          </div>
 
@@ -583,7 +594,7 @@
                     <div class="color-white education-thumb">
                          <div class="wow fadeInUp section-title" data-wow-delay="0.8s">
                               <h1>My Education</h1>
-                              <p class="color-white">I'am a graduate of Agriculture Science.</p>
+                              <p class="color-white">I hold a bachelor’s degree in agricultural science.</p>
                          </div>
 
                          <div class="wow fadeInUp color-white media" data-wow-delay="1.2s">
@@ -591,8 +602,8 @@
                                    <i class="fas fa-graduation-cap"></i>
                               </div>
                               <div class="media-body">
-                                   <h3 class="media-heading">Bachelor in Agriculture Science <br><small>2018 FEB - 2022 NOV</small></h3>
-                                   <p class="color-white">Agriculture and Forestry University, Rampur,Chitwan, Nepal.</p>
+                                   <h3 class="media-heading">Bachelor’s Degree in Agricultural Science <br><small>2018 FEB - 2022 NOV</small></h3>
+                                   <p class="color-white">Agriculture and Forestry University, Rampur, Chitwan, Nepal.</p>
                               </div>
                          </div>
 
@@ -670,21 +681,20 @@
                </div>
 
                <div class="col-md-3 col-sm-6">
-                    <div class="background-image contact-img"></div>
+                    <img class="contact-img" src="images/contact-fikkal.webp" alt="Damodar Pokhrel outdoors" width="2001" height="2048" loading="lazy">
                </div>
 
                <div class="bg-dark col-md-3 col-sm-6">
                     <div class="contact-thumb">
                          <div class="wow fadeInUp contact-info" data-wow-delay="0.6s">
                               <h3 class="color-white">Visit my office</h3>
-                              <p>Department of Agriculture
-                                   Hariharbhawan, Lalitpur</p>
+                              <p>Cardamom Development Center, Fikkal, Ilam.</p>
                          </div>
 
                          <div class="wow fadeInUp contact-info" data-wow-delay="0.8s">
                               <h3 class="color-white">Contact.</h3>
                               <p><i class="fa fa-phone"></i> 9852675354</p>
-                              <p><i class="fa fa-envelope"></i> <a href="mailto:agrotecn@gmil.com">agrotecn@gmail.com</a></p>
+                              <p><i class="fa fa-envelope"></i> <a href="mailto:agrotecn@gmail.com">agrotecn@gmail.com</a></p>
                               <p><i class="fa fa-globe"></i> <a href="#">damodar-pokhrel.com.np</a></p>
                          </div>
 
